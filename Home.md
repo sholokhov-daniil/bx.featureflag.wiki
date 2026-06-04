@@ -88,7 +88,6 @@ Runtime Rules
 - [[Feature Facade]]
 - [[UI Strategies]]
 - [[Runtime Rules]]
-- [[Custom Strategies]]
 
 ### Справочная информация
 
