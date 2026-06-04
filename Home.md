@@ -76,6 +76,7 @@ Runtime Rules
 
 - [[Installation]]
 - [[Quick Start]]
+- [[Administration Page]]
 
 ### Основы
 
