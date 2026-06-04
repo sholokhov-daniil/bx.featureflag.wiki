@@ -29,6 +29,77 @@ Feature Flags позволяют отделить процесс доставк�
 - быстро отключать проблемную функциональность без релиза
 - безопасно проводить миграцию между версиями системы
 
+## Как работает Feature Flag
+
+Функциональность считается доступной только если одновременно выполняются все условия:
+
+1. Feature Flag включён глобально
+2. Пользователь прошёл хотя бы одну UI-стратегию
+3. Пользователь прошёл все runtime-правила
+
+```text
+Feature::isEnabled()
+        │
+        ▼
+ENABLED = true
+        │
+        ▼
+UI Strategies
+        │
+        ▼
+Runtime Rules
+        │
+        ▼
+      TRUE
+```
+
+---
+
+## Жизненный цикл Feature Flag
+
+Рекомендуемый процесс использования:
+
+1. Создание Feature Flag
+2. Ограниченный rollout
+3. Тестирование
+4. Расширение аудитории
+5. Полный rollout
+6. Назначение даты удаления
+7. Удаление старой логики
+8. Удаление Feature Flag
+
+---
+
+## Документация
+
+### Начало работы
+
+- [[Installation]]
+- [[Quick Start]]
+
+### Основы
+
+- [[Architecture]]
+- [[Feature Evaluation]]
+- [[Lifecycle]]
+
+### API
+
+- [[Feature Facade]]
+- [[UI Strategies]]
+- [[Runtime Rules]]
+- [[Custom Strategies]]
+
+### Справочная информация
+
+- [[Database Schema]]
+- [[Examples]]
+- [[Best Practices]]
+- [[Production Recommendations]]
+- [[Limitations]]
+
+---
+
 ## Основные преимущества
 
 ### Безопасный rollout
