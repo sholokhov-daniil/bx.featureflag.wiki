@@ -80,7 +80,6 @@ Runtime Rules
 ### Основы
 
 - [[Architecture]]
-- [[Feature Evaluation]]
 - [[Lifecycle]]
 
 ### API
